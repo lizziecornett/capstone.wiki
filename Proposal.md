@@ -1,14 +1,14 @@
-Problem Statement:
+**Problem Statement:**
 Cyanobacteria are photosynthesizing bacteria that can be found on land and in bodies of water all over the world (Shambaugh, 2016, p. 217). A cyanobacteria bloom occurs when there is a population spike of cyanobacteria in a body of water. Since various species of cyanobacteria produce various toxins, called cyanotoxins, as waste, these blooms can cause harm to people and animals that interact with the water during a bloom (Shambaugh, 2016, p. 219). Thus, all cyanobacteria blooms are treated as dangerous.
 Tracking cyanobacteria blooms is resource and labor intensive, which is why bloom tracking is done by citizen scientist volunteers in Vermont. For municipal beaches in Burlington, VT, the water is tested for cyanotoxins 3 or 4 times a day during the summer and beaches are closed accordingly (Burlington Parks Recreation Waterfront, 2025). Predictive modeling of cyanobacteria populations is another possible tool to help Vermont residents and tourists stay informed.
 
 
-Proposed Solution:
+**Proposed Solution:**
 	Predictive modeling of cyanobacteria blooms would lead to a more robust warning system. Several methods to model cyanobacteria populations have been made over the years.
 
-Scope:
-compare different mathematical models for cyanobacteria populations
-implement cyanobacteria population models with visualizations
+**Scope:**
+* compare different mathematical models for cyanobacteria populations
+* implement cyanobacteria population models with visualizations
 
 **Works Cited**
 
