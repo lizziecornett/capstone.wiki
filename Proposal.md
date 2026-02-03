@@ -7,8 +7,12 @@ Tracking cyanobacteria blooms is resource and labor intensive, which is why bloo
 	Predictive modeling of cyanobacteria blooms would lead to a more robust warning system. Several methods to model cyanobacteria populations have been made over the years. This project will use lake data posted by the Vermont Department of Health to model cyanobacteria blooms. This data was collected by citizen scientist volunteers and the Vermont Department of Environmental Conservation. Each data point includes information like latitude and longitude of the sample, water temperature, potentially toxic cyanobacteria present, 
 
 **Scope:**
+* data collection and data fusion (bloom data, weather data, etc,) 
+* data processing
 * compare different mathematical models for cyanobacteria populations
-* implement cyanobacteria population models with visualizations
+* implement cyanobacteria population models
+* implement cyanobacteria model visualizations
+
 
 **Works Cited**
 
